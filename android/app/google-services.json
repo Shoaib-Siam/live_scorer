@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "369035918743",
+    "firebase_url": "https://vendy101-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "vendy101",
+    "storage_bucket": "vendy101.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:369035918743:android:3bf231a7f5144892f658d2",
+        "android_client_info": {
+          "package_name": "com.example.live_scorer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgbSeGpIRWnZrExLkhNQnwQrByD0WCmNY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:369035918743:android:f8d6bbdf69d54428f658d2",
+        "android_client_info": {
+          "package_name": "com.example.score_updater"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgbSeGpIRWnZrExLkhNQnwQrByD0WCmNY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
